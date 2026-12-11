@@ -84,4 +84,12 @@
     <loc>https://rudrasarker.is-a.dev/spark/sitemap.xml</loc>
     <lastmod>2026-12-11</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://rudrasarker.is-a.dev/hyper-reason/sitemap.xml</loc>
+    <lastmod>2026-12-11</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://rudrasarker.is-a.dev/porichoy/sitemap.xml</loc>
+    <lastmod>2026-12-11</lastmod>
+  </sitemap>
 </sitemapindex>
